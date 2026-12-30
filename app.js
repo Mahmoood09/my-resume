@@ -235,7 +235,7 @@
       var teaser = item.soon ? '<div class="teaser"><span>Trailer</span><strong>Coming soon</strong><p>' + esc(item.soon) + '</p></div>' : '';
       var links = (item.links || []).map(function (l) {
         var inner = esc(l.label) + ' <span aria-hidden="true">&#8599;</span>';
-        return l.url ? '<a class="link-btn" href="' + l.url + '">' + inner + '</a>' : '<span class="link-btn" role="link" aria-disabled="true">' + inner + '</span>';
+        return l.url ? '<a class="link-btn" href="' + l.url + '" target="_blank" rel="noopener">' + inner + '</a>' : '<span class="link-btn" role="link" aria-disabled="true">' + inner + '</span>';
       }).join("");
       var secs = (item.sections || []).map(function (sec) {
         return '<h2>' + esc(sec.h) + '</h2>' + (sec.text ? '<p>' + esc(sec.text) + '</p>' : '') +
