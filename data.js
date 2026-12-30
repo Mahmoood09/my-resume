@@ -22,9 +22,28 @@ window.SITE = {
 
   items: [
     {
+      id: "woodwork",
+      cats: ["activities"],
+      title: "Woodworking",
+      tag: "Three years of craftsmanship",
+      year: "2023 - now",
+      photos: 5,
+      facts: [
+        ["Field", "Craftsmanship"],
+        ["Experience", "3 years"],
+        ["Materials", "Wood"],
+        ["Work style", "Hands-on, by hand and tool"]
+      ],
+      about: "I have been doing woodworking for 3 years. It is a traditional Uzbek art that demands patience and hard work.",
+      points: [
+        "Pieces designed and built from raw material",
+        "Learned from a craftsmanship teacher"
+      ]
+    },
+    {
       id: "suicide",
       cats: ["activities"],
-      title: "Suicide",
+      title: "Suicide - the movie",
       tag: "My short film",
       year: "2026",
       photos: 4,
@@ -46,33 +65,15 @@ window.SITE = {
       ]
     },
     {
-      id: "nextfilm",
-      cats: ["personal"],
-      title: "Next film",
-      tag: "",
-      year: "Later",
-      blank: "Coming soon",
-      photos: 0,
-      facts: [],
-      about: "The new film will be developed and published soon."
-    },
-    {
-      id: "woodwork",
+      id: "running",
       cats: ["activities"],
-      title: "Woodworking",
-      tag: "Three years of craftsmanship",
-      year: "2023 - now",
-      photos: 5,
+      title: "Running",
+      tag: "",
+      year: "2026",
+      photos: 4,
       facts: [
-        ["Field", "Craftsmanship"],
-        ["Experience", "3 years"],
-        ["Materials", "Wood"],
-        ["Work style", "Hands-on, by hand and tool"]
-      ],
-      about: "I have been doing woodworking for 3 years. It is a traditional Uzbek art that demands patience and hard work.",
-      points: [
-        "Pieces designed and built from raw material",
-        "Learned from a craftsmanship teacher"
+        ["Personal record", "21 km"],
+        ["Goal", "Finishing half a marathon in a Batman costume"]
       ]
     },
     {
@@ -94,18 +95,6 @@ window.SITE = {
       about: "A game that has many endings depending on your actions.",
       points: [
         "Team manager and dialogue writer"
-      ]
-    },
-    {
-      id: "running",
-      cats: ["activities"],
-      title: "Running",
-      tag: "",
-      year: "2026",
-      photos: 4,
-      facts: [
-        ["Personal record", "21 km"],
-        ["Goal", "Finishing half a marathon in a Batman costume"]
       ]
     },
     {
@@ -174,6 +163,17 @@ window.SITE = {
       photos: 4,
       facts: [],
       about: "Zakovat is a team intellectual game where you and your team try to find correct answers by logically linking many historical and mythological stories."
+    },
+    {
+      id: "nextfilm",
+      cats: ["personal"],
+      title: "Next film",
+      tag: "",
+      year: "Later",
+      blank: "Coming soon",
+      photos: 0,
+      facts: [],
+      about: "The new film will be developed and published soon."
     }
   ]
 };
